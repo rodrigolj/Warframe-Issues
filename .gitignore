@@ -1,0 +1,8 @@
+# Ignore everything by default so unrelated Warframe screenshots are never committed accidentally.
+# Track specific images explicitly with add-image.bat (or: git add -f -- <filename>)
+*
+!.gitignore
+!.gitattributes
+!add-image.ps1
+!add-image.bat
+!README.md
